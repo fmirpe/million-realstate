@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\controllers\\propertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\controllers\\propertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F9E81D-5286-4331-9FB2-9CC749571518}|RealEstate.Tests\\RealEstate.Tests.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.tests\\propertiescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F9E81D-5286-4331-9FB2-9CC749571518}|RealEstate.Tests\\RealEstate.Tests.csproj|solutionrelative:realestate.tests\\propertiescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F9E81D-5286-4331-9FB2-9CC749571518}|RealEstate.Tests\\RealEstate.Tests.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.tests\\realestate.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{63F9E81D-5286-4331-9FB2-9CC749571518}|RealEstate.Tests\\RealEstate.Tests.csproj|solutionrelative:realestate.tests\\realestate.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\propertylistitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\propertylistitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\propertyimageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\propertyimageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\propertyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\propertyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\createpropertyrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\createpropertyrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\addpropertyimagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\addpropertyimagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.infrastructure\\persistence\\realestatedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|solutionrelative:realestate.infrastructure\\persistence\\realestatedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.infrastructure\\entities\\propertytrace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|solutionrelative:realestate.infrastructure\\entities\\propertytrace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\propertyfilterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\propertyfilterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\changepricerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\changepricerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.api\\models\\updatepropertyrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF81BCDC-05E3-49C4-BFC3-F0161EF599E7}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\models\\updatepropertyrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.infrastructure\\entities\\propertyimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|solutionrelative:realestate.infrastructure\\entities\\propertyimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.infrastructure\\entities\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|solutionrelative:realestate.infrastructure\\entities\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|c:\\desarrollo\\personal\\pruebatecnica\\million\\realestatesolution\\realestate.infrastructure\\entities\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A07F2EB5-3F7C-470B-ADCB-063B6E572612}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|solutionrelative:realestate.infrastructure\\entities\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PropertyListItemResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyListItemResponse.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\PropertyListItemResponse.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyListItemResponse.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\PropertyListItemResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:15:59.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PropertiesControllerTests.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Tests\\PropertiesControllerTests.cs",
+              "RelativeDocumentMoniker": "RealEstate.Tests\\PropertiesControllerTests.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Tests\\PropertiesControllerTests.cs",
+              "RelativeToolTip": "RealEstate.Tests\\PropertiesControllerTests.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAwwGkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:08:35.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PropertiesController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "RelativeToolTip": "RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAwwNgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:30:32.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RealEstate.Tests",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Tests\\RealEstate.Tests.csproj",
+              "RelativeDocumentMoniker": "RealEstate.Tests\\RealEstate.Tests.csproj",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Tests\\RealEstate.Tests.csproj",
+              "RelativeToolTip": "RealEstate.Tests\\RealEstate.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T05:19:56.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PropertyImageResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyImageResponse.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\PropertyImageResponse.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyImageResponse.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\PropertyImageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:13:24.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddPropertyImageRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\AddPropertyImageRequest.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\AddPropertyImageRequest.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\AddPropertyImageRequest.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\AddPropertyImageRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:23:47.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RealEstateDbContext.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Persistence\\RealEstateDbContext.cs",
+              "RelativeDocumentMoniker": "RealEstate.Infrastructure\\Persistence\\RealEstateDbContext.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Persistence\\RealEstateDbContext.cs",
+              "RelativeToolTip": "RealEstate.Infrastructure\\Persistence\\RealEstateDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:13:35.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PropertyResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyResponse.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\PropertyResponse.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyResponse.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\PropertyResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:06:11.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PropertyFilterRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyFilterRequest.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\PropertyFilterRequest.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\PropertyFilterRequest.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\PropertyFilterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:24:11.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreatePropertyRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\CreatePropertyRequest.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\CreatePropertyRequest.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\CreatePropertyRequest.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\CreatePropertyRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:22:04.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PropertyTrace.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\PropertyTrace.cs",
+              "RelativeDocumentMoniker": "RealEstate.Infrastructure\\Entities\\PropertyTrace.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\PropertyTrace.cs",
+              "RelativeToolTip": "RealEstate.Infrastructure\\Entities\\PropertyTrace.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:12:24.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RealEstate.Api\\appsettings.json",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\appsettings.json",
+              "RelativeToolTip": "RealEstate.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T04:27:38.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Startup.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Startup.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Startup.cs",
+              "RelativeToolTip": "RealEstate.Api\\Startup.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:20:29.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChangePriceRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\ChangePriceRequest.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\ChangePriceRequest.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\ChangePriceRequest.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\ChangePriceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:23:14.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Program.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Program.cs",
+              "RelativeToolTip": "RealEstate.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:20:32.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdatePropertyRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\UpdatePropertyRequest.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Models\\UpdatePropertyRequest.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Api\\Models\\UpdatePropertyRequest.cs",
+              "RelativeToolTip": "RealEstate.Api\\Models\\UpdatePropertyRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:22:43.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PropertyImage.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\PropertyImage.cs",
+              "RelativeDocumentMoniker": "RealEstate.Infrastructure\\Entities\\PropertyImage.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\PropertyImage.cs",
+              "RelativeToolTip": "RealEstate.Infrastructure\\Entities\\PropertyImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:11:52.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\Property.cs",
+              "RelativeDocumentMoniker": "RealEstate.Infrastructure\\Entities\\Property.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\Property.cs",
+              "RelativeToolTip": "RealEstate.Infrastructure\\Entities\\Property.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:11:07.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\Owner.cs",
+              "RelativeDocumentMoniker": "RealEstate.Infrastructure\\Entities\\Owner.cs",
+              "ToolTip": "C:\\Desarrollo\\Personal\\pruebatecnica\\million\\RealEstateSolution\\RealEstate.Infrastructure\\Entities\\Owner.cs",
+              "RelativeToolTip": "RealEstate.Infrastructure\\Entities\\Owner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:10:25.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
